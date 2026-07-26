@@ -4,7 +4,7 @@
 
 I'm a Computer Science Engineering student specializing in **Artificial Intelligence & Machine Learning**, passionate about turning data into meaningful insights and building practical technology solutions.
 
-I enjoy working with **data analytics, business intelligence, machine learning, and AI-powered applications**.
+I enjoy working with **data analytics, machine learning, and AI-powered applications**.
 
 ---
 
@@ -25,24 +25,15 @@ I enjoy working with **data analytics, business intelligence, machine learning, 
 ### 💻 Programming & Data
 
 
-
-\
-
 ### 📊 Data Analytics & Visualization
 
-\
 
 ### 🤖 AI & Machine Learning
 
-
-\
-
+ 
 ### 🧰 Tools & Technologies
 
 
-
-
-\
 
 ---
 
@@ -143,7 +134,9 @@ I'm currently focused on improving my **SQL, Python, Data Analytics, and Machine
 I'm always interested in connecting with fellow developers, data enthusiasts, and professionals working in **Data Analytics, AI, and Machine Learning**.
 
 📧 Email: [ridhimasingh0831@gmail.com](mailto:ridhimasingh0831@gmail.com) 
+
 💼 LinkedIn: https://www.linkedin.com/in/ridhimasingh04/
+
 🐙 GitHub: https://github.com/ridhimaXaiml
 
 ---
